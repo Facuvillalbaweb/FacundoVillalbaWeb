@@ -1,393 +1,335 @@
 <!DOCTYPE html>
 <html lang="es">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Facundo Villalba Web - Desarrollo Web con IA</title>
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;700&family=Nunito+Sans:wght@400;600&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-    <link rel="stylesheet" href="styles.css">
-    <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Facu Villalba WEB — Desarrollador Frontend &amp; Diseño Web</title>
+  <meta name="description" content="Portafolio personal de Facu Villalba WEB. Desarrollo frontend a medida, diseño UI/UX minimalista y arquitectura web de alto rendimiento para estudios, agencias y profesionales.">
+  <meta name="theme-color" content="#060814">
+  <meta name="color-scheme" content="dark">
+
+  <!-- Open Graph & Twitter -->
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="es_AR">
+  <meta property="og:site_name" content="Facu Villalba WEB">
+  <meta property="og:title" content="Facu Villalba WEB — Desarrollador Frontend &amp; Diseño Web">
+  <meta property="og:description" content="Desarrollo frontend a medida, diseño UI/UX minimalista y arquitectura web de alto rendimiento para estudios, agencias y profesionales.">
+  <meta property="og:image" content="images/og-share.png">
+  <meta property="og:image:type" content="image/png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Facu Villalba WEB — Desarrollo Frontend y Diseño Web">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Facu Villalba WEB — Desarrollador Frontend &amp; Diseño Web">
+  <meta name="twitter:description" content="Desarrollo frontend a medida, diseño UI/UX minimalista y arquitectura web de alto rendimiento.">
+  <meta name="twitter:image" content="images/og-share.png">
+  <meta name="twitter:image:alt" content="Facu Villalba WEB — Desarrollo Frontend y Diseño Web">
+  <link rel="image_src" href="images/og-share.png">
+
+  <!-- Favicon -->
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+
+  <!-- Tipografías -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <!-- Estilos -->
+  <link rel="stylesheet" href="normalize.css">
+  <link rel="stylesheet" href="style.css">
+
+  <!-- Datos Estructurados -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Person",
+        "@id": "#facu-villalba",
+        "name": "Facundo Villalba",
+        "alternateName": "Facu Villalba WEB",
+        "jobTitle": "Desarrollador Frontend & Diseñador Web",
+        "description": "Desarrollador frontend y diseñador UI/UX especializado en sitios web a medida, arquitectura modular y rendimiento web.",
+        "image": "images/og-share.png",
+        "email": "mailto:facuvillalbaweb@gmail.com",
+        "telephone": "+543751340173",
+        "address": {
+          "@type": "PostalAddress",
+          "addressCountry": "AR"
+        }
+      },
+      {
+        "@type": "ProfessionalService",
+        "name": "Facu Villalba WEB — Desarrollo Frontend & Diseño Web",
+        "provider": { "@id": "#facu-villalba" },
+        "image": "images/og-share.png",
+        "telephone": "+543751340173",
+        "areaServed": "Worldwide",
+        "serviceType": [
+          "Desarrollo Web & Landing Pages",
+          "Diseño UI/UX & Sistemas Adaptativos",
+          "Optimización de Rendimiento & SEO Técnico",
+          "Colaboración Frontend con Agencias"
+        ]
+      }
+    ]
+  }
+  </script>
+
+  <!-- Preload solo al entrar al sitio (sin parpadeo) -->
+  <script>
+    (() => {
+      try {
+        const ref = document.referrer;
+        const externalRef = Boolean(
+          ref &&
+          location.protocol.startsWith("http") &&
+          new URL(ref).origin !== location.origin
+        );
+        const entered =
+          sessionStorage.getItem("fv_site_entered") === "1" ||
+          window.name === "fv_site_entered";
+        if (!entered || externalRef) {
+          document.documentElement.classList.add("has-preloader");
+        }
+      } catch {
+        document.documentElement.classList.add("has-preloader");
+      }
+    })();
+  </script>
 </head>
 <body>
-    <!-- Preloader -->
-    <div class="preloader">
-        <div class="preloader-text" data-text="FV WEB">FV WEB</div>
-    </div>
+  <a href="#mainContent" class="skip-link">Saltar al contenido principal</a>
 
-    <!-- Partículas de fondo -->
-    <div class="particles">
-        <div class="particle"></div>
-        <div class="particle"></div>
-        <div class="particle"></div>
-        <div class="particle"></div>
-        <div class="particle"></div>
-        <div class="particle"></div>
-        <div class="particle"></div>
-        <div class="particle"></div>
-        <div class="particle"></div>
-        <div class="particle"></div>
+  <!-- Preloader de Entrada (3s solo en la entrada al sitio) -->
+  <div class="site-preloader" id="sitePreloader" role="status" aria-live="polite" aria-label="Cargando Facu Villalba WEB">
+    <div class="preloader-core">
+      <div class="preloader-emblem">
+        <svg class="preloader-ring" viewBox="0 0 96 96" aria-hidden="true">
+          <rect x="3" y="3" width="90" height="90" rx="24" pathLength="100"></rect>
+        </svg>
+        <span class="preloader-fv">FV</span>
+        <span class="preloader-divider" aria-hidden="true"></span>
+        <span class="preloader-web">WEB</span>
+      </div>
+      <div class="preloader-wordmark" aria-hidden="true">
+        Facu Villalba <span>WEB</span>
+      </div>
+      <div class="preloader-bar-wrap" aria-hidden="true">
+        <div class="preloader-bar-fill" id="preloaderBarFill"></div>
+      </div>
+      <span class="preloader-percent" id="preloaderPercent" aria-hidden="true">00%</span>
     </div>
+  </div>
 
-    <!-- Header Sticky -->
-    <header class="header">
-        <div class="container">
-            <a href="index.html" class="logo">
-                <span class="logo-text">FV</span>
-                <span class="logo-highlight">WEB</span>
-            </a>
-            
-            <nav class="nav">
-                <ul class="nav-list">
-                    <li><a href="#inicio" class="nav-link">Inicio</a></li>
-                    <li><a href="#sobre-nosotros" class="nav-link">Sobre mí</a></li>
-                    <li><a href="#servicios" class="nav-link">Servicios</a></li>
-                    <li><a href="#portfolio" class="nav-link">Portfolio</a></li>
-                    <li><a href="#contacto" class="nav-link">Contacto</a></li>
-                </ul>
-                <a href="#contacto" class="btn btn-primary btn-neon">Reservá tu llamada</a>
-                <button class="nav-toggle" aria-label="Abrir menú">
-                    <span class="hamburger"></span>
-                </button>
-            </nav>
+  <!-- Atmósfera Nocturna Azul & Morado -->
+  <div class="ambient-canvas" aria-hidden="true">
+    <div class="ambient-orb ambient-orb--blue"></div>
+    <div class="ambient-orb ambient-orb--purple"></div>
+    <div class="ambient-grid"></div>
+  </div>
+
+  <!-- Menú Hamburguesa Desplegable (Tablets y Smartphones) -->
+  <dialog class="mobile-drawer" id="mobileDrawer" closedby="any" aria-label="Menú principal móvil">
+    <div class="mobile-drawer-inner">
+      <div class="mobile-drawer-top">
+        <div class="brand-lockup-static">
+          <span class="brand-mark" aria-hidden="true">
+            <span class="brand-mark-fv">FV</span>
+            <span class="brand-mark-web">WEB</span>
+          </span>
+          <span class="brand-name">Facu Villalba <span class="brand-web">WEB</span></span>
         </div>
+        <button type="button" class="nav-toggle is-open mobile-drawer-close" id="mobileDrawerClose" aria-label="Cerrar menú de navegación" autofocus>
+          <span class="burger-orbit" aria-hidden="true">
+            <span class="burger-bar burger-bar--top"></span>
+            <span class="burger-bar burger-bar--mid"></span>
+            <span class="burger-bar burger-bar--bot"></span>
+          </span>
+        </button>
+      </div>
+      <ul class="mobile-nav-list">
+        <li class="mobile-nav-item">
+          <a href="index.html" class="mobile-nav-link is-active" aria-current="page">
+            <span>Inicio</span>
+            <span class="mobile-nav-index">01</span>
+          </a>
+        </li>
+        <li class="mobile-nav-item">
+          <a href="proyectos.html" class="mobile-nav-link">
+            <span>Proyectos</span>
+            <span class="mobile-nav-index">02</span>
+          </a>
+        </li>
+        <li class="mobile-nav-item">
+          <a href="servicios.html" class="mobile-nav-link">
+            <span>Servicios</span>
+            <span class="mobile-nav-index">03</span>
+          </a>
+        </li>
+        <li class="mobile-nav-item">
+          <a href="contacto.html" class="mobile-nav-link">
+            <span>Contacto</span>
+            <span class="mobile-nav-index">04</span>
+          </a>
+        </li>
+      </ul>
+      <div class="mobile-drawer-meta">
+        <a href="privacidad.html">Privacidad</a>
+        <span>·</span>
+        <a href="terminos.html">Términos</a>
+      </div>
+    </div>
+  </dialog>
+
+  <div class="app-shell">
+    <!-- Header Compacto -->
+    <header class="site-header">
+      <div class="container header-inner">
+        <a href="index.html" class="brand" aria-label="Facu Villalba WEB — Inicio">
+          <span class="brand-mark" aria-hidden="true">
+            <span class="brand-mark-fv">FV</span>
+            <span class="brand-mark-web">WEB</span>
+          </span>
+          <span class="brand-text">
+            <span class="brand-name">Facu Villalba <span class="brand-web">WEB</span></span>
+            <span class="brand-role">Frontend &amp; Diseño Web</span>
+          </span>
+        </a>
+
+        <nav class="desktop-nav" aria-label="Navegación principal">
+          <a href="index.html" class="nav-link is-active" aria-current="page"><span class="nav-dot"></span>Inicio</a>
+          <a href="proyectos.html" class="nav-link"><span class="nav-dot"></span>Proyectos</a>
+          <a href="servicios.html" class="nav-link"><span class="nav-dot"></span>Servicios</a>
+          <a href="contacto.html" class="nav-link"><span class="nav-dot"></span>Contacto</a>
+        </nav>
+
+        <button
+          type="button"
+          class="nav-toggle"
+          id="navToggle"
+          aria-expanded="false"
+          aria-controls="mobileDrawer"
+          aria-label="Abrir menú de navegación"
+        >
+          <span class="burger-orbit" aria-hidden="true">
+            <span class="burger-bar burger-bar--top"></span>
+            <span class="burger-bar burger-bar--mid"></span>
+            <span class="burger-bar burger-bar--bot"></span>
+          </span>
+        </button>
+      </div>
     </header>
 
-    <!-- Hero Section -->
-    <section id="inicio" class="hero">
-        <div class="hero-bg">
-            <img src="images/photo-hero.jpeg" alt="Escritorio de trabajo con una laptop mostrando código." class="hero-img">
-            <div class="hero-overlay"></div>
-        </div>
-        <div class="container">
-            <div class="hero-content">
-                <h1 class="hero-title">Sitios web profesionales, creados con inteligencia</h1>
-                <p class="hero-subtitle">Convierte tu idea en una web lista para destacar en tiempo record, con el poder de la IA.</p>
-                <a href="#portfolio" class="btn btn-secondary btn-large btn-neon">Ver trabajos</a>
-            </div>
-        </div>
-        <div class="scroll-indicator">
-            <span></span>
-        </div>
-    </section>
+    <!-- Contenido Principal Compacto -->
+    <main class="site-main" id="mainContent" tabindex="-1">
+      <div class="container page-frame">
+        <div class="page-scroll-box custom-scroll">
+          <section class="hero-layout" aria-labelledby="heroHeading">
+            <div class="hero-copy">
+              <div class="pill-badge">
+                <span class="status-pulse" aria-hidden="true"></span>
+                <span>Disponible para proyectos y colaboraciones</span>
+              </div>
 
-    <!-- Sobre Nosotros -->
-    <section id="sobre-nosotros" class="section about">
-        <div class="container">
-            <h2 class="section-title neon-text">Sobre mí</h2>
-            <div class="about-grid">
-                <div class="about-image">
-                    <div class="image-wrapper">
-                        <img src="images/face-photo.jpeg" alt="Facundo Villalba" class="img-fluid">
-                        <div class="image-overlay"></div>
-                        <div class="neon-border"></div>
-                    </div>
-                </div>
-                <div class="about-content">
-                    <p>Hola, soy Facundo Villalba, desarrollador web con pasión por la tecnología y las soluciones prácticas. Me dedico a crear sitios web modernos y eficientes, adaptados a las necesidades de cada cliente.</p>
-                    <p>También trabajo con dashboards interactivos y automatización de redes sociales, buscando siempre facilitar procesos y visualizar datos de forma clara.</p>
-                    <p>Me encanta incorporar herramientas de inteligencia artificial en mis proyectos, lo que me permite agilizar el desarrollo y ofrecer a mis clientes resultados más satisfactorios en menos tiempo.</p>
-                    <p>Mi enfoque está en hacer que la tecnología trabaje a tu favor, de forma simple, inteligente y efectiva.</p>
-                    <div class="skills">
-                        <span class="skill-tag neon-tag">Desarrollo Web</span>
-                        <span class="skill-tag neon-tag">Automatización</span>
-                        <span class="skill-tag neon-tag">Inteligencia Artificial</span>
-                        <span class="skill-tag neon-tag">Diseño Responsivo</span>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
+              <h1 id="heroHeading" class="hero-title">
+                Interfaces web limpias, <span class="hero-title-gradient">fluidas y pensadas al detalle.</span>
+              </h1>
 
-    <!-- Servicios -->
-    <section id="servicios" class="section services">
-        <div class="container">
-            <h2 class="section-title neon-text">Mis servicios</h2>
-            <div class="services-grid">
-                <div class="service-card">
-                    <div class="service-icon neon-icon">
-                        <i class="fas fa-code"></i>
-                    </div>
-                    <h3>Desarrollo Web Personalizado</h3>
-                    <p>Creación de sitios web a medida, optimizados para SEO y con diseño responsivo que se adapta a todos los dispositivos.</p>
-                    <a href="#contacto" class="btn btn-text btn-neon-text">Saber más <i class="fas fa-arrow-right"></i></a>
-                </div>
-                
-                <div class="service-card">
-                    <div class="service-icon neon-icon">
-                        <i class="fas fa-robot"></i>
-                    </div>
-                    <h3>Soluciones con IA</h3>
-                    <p>Implementación de herramientas de inteligencia artificial para automatizar procesos y mejorar la experiencia de usuario.</p>
-                    <a href="#contacto" class="btn btn-text btn-neon-text">Saber más <i class="fas fa-arrow-right"></i></a>
-                </div>
-                
-                <div class="service-card">
-                    <div class="service-icon neon-icon">
-                        <i class="fas fa-chart-bar"></i>
-                    </div>
-                    <h3>Dashboards Interactivos</h3>
-                    <p>Diseño y desarrollo de dashboards para la visualización de datos en tiempo real y seguimiento de KPIs.</p>
-                    <a href="#contacto" class="btn btn-text btn-neon-text">Saber más <i class="fas fa-arrow-right"></i></a>
-                </div>
-                
-                <div class="service-card">
-                    <div class="service-icon neon-icon">
-                        <i class="fas fa-share-alt"></i>
-                    </div>
-                    <h3>Automatización de Redes</h3>
-                    <p>Sistemas para programar y automatizar publicaciones en redes sociales, ahorrando tiempo y mejorando consistencia.</p>
-                    <a href="#contacto" class="btn btn-text btn-neon-text">Saber más <i class="fas fa-arrow-right"></i></a>
-                </div>
-            </div>
-        </div>
-    </section>
+              <p class="hero-subtitle">
+                Soy <strong>Facundo Villalba</strong>, desarrollador frontend y diseñador web. Construyo sitios a medida para estudios, agencias, empresas y profesionales independientes que buscan precisión visual, arquitectura modular y velocidad real en cada pantalla.
+              </p>
 
-    <!-- Portfolio -->
-    <section id="portfolio" class="section portfolio">
-        <div class="container">
-            <h2 class="section-title neon-text">Mis proyectos</h2>
-            <div class="portfolio-grid">
-                <div class="portfolio-item">
-                    <div class="portfolio-image">
-                        <img src="images\images proyects\item.amatista.png" alt="Proyecto Abogados" class="img-fluid">
-                        <div class="portfolio-overlay">
-                            <h3>Hotel Amatista</h3>
-                            <p>Web corporativa para hotel con un diseño funcional y claro, enfocado en mostrar habitaciones, servicios y facilitar la reserva.</p>
-                            <a href="https://amatistahotel.com" class="btn btn-outline btn-neon-outline" target="_blank" rel="noopener noreferrer">Ver proyecto</a>
-                        </div>
-                    </div>
-                </div>
-                <div class="portfolio-item">
-                    <div class="portfolio-image">
-                        <img src="images\images proyects\item.chascomus.png" alt="Proyecto Ebook Cocina" class="img-fluid">
-                        <div class="portfolio-overlay">
-                            <h3>Guardería Náutica Chascomús</h3>
-                            <p>Plataforma web que combina servicios náuticos, e-commerce de accesorios y reserva de alojamientos en un diseño intuitivo.</p>
-                            <a href="https://guarderianauticachascomus.com" class="btn btn-outline btn-neon-outline" target="_blank" rel="noopener noreferrer">Ver proyecto</a>
-                        </div>
-                    </div>
-                </div>
-                <div class="portfolio-item">
-                    <div class="portfolio-image">
-                        <img src="images/images proyects/item-companiausa.png" alt="Proyecto Psicóloga" class="img-fluid">
-                        <div class="portfolio-overlay">
-                            <h3>Tu compañía en USA</h3>
-                            <p>Contabilidad para Residentes y No Residentes Americanos</p>
-                            <a href="https://tucompaniaenusa.github.io/TuCompaniaEnUSA/" class="btn btn-outline btn-neon-outline" target="_blank" rel="noopener noreferrer">Ver proyecto</a>
-                        </div>
-                    </div>
-                </div>
-                <div class="portfolio-item">
-                    <div class="portfolio-image">
-                        <img src="images\images proyects\item-misticagym.png" alt="Proyecto Psicopedagoga" class="img-fluid">
-                        <div class="portfolio-overlay">
-                            <h3>MisticaGym</h3>
-                            <p>Web para gimnasio funcional con diseño moderno y limpio, que destaca sus planes, horarios e integración con Gympass.</p>
-                            <a href="https://misticagym.com" class="btn btn-outline btn-neon-outline" target="_blank" rel="noopener noreferrer">Ver proyecto</a>
-                        </div>
-                    </div>
-                </div>
-                <div class="portfolio-item">
-                    <div class="portfolio-image">
-                        <img src="images/images proyects/item-blackforce.png" alt="Proyecto Gimnasio Blackforce" class="img-fluid">
-                        <div class="portfolio-overlay">
-                            <h3>Gimnasio Blackforce</h3>
-                            <p>Web moderna con temática oscura y neón para un gimnasio, incluyendo slider de imágenes y planes de precios.</p>
-                            <a href="https://facuvillalbaweb.github.io/GimnasioBlackforce/" class="btn btn-outline btn-neon-outline" target="_blank" rel="noopener noreferrer">Ver proyecto</a>
-                        </div>
-                    </div>
-                </div>
-                <div class="portfolio-item">
-                    <div class="portfolio-image">
-                        <img src="images/images proyects/item-turismoarg.png" alt="Proyecto Agencia de Turismo" class="img-fluid">
-                        <div class="portfolio-overlay">
-                            <h3>Agencia de Turismo</h3>
-                            <p>Sitio web para una agencia de viajes, con secciones dinámicas para paquetes turísticos, destinos y un blog interactivo.</p>
-                            <a href="https://facuvillalbaweb.github.io/turismoarg/" class="btn btn-outline btn-neon-outline" target="_blank" rel="noopener noreferrer">Ver proyecto</a>
-                        </div>
-                    </div>
-                </div>
-            </div>
-            <div class="text-center">
-                <a href="portfolio.html" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-large btn-neon">Ver portfolio completo</a>
-            </div>
-        </div>
-    </section>
+              <ul class="hero-stack-row" aria-label="Especialidades técnicas">
+                <li>HTML5 Semántico</li>
+                <li>CSS Moderno</li>
+                <li>JavaScript Nativo</li>
+                <li>UI/UX Responsivo</li>
+                <li>Core Web Vitals</li>
+              </ul>
 
-    <!--  Testimonios 
-    <section id="testimonios" class="section testimonials">
-        <div class="container">
-            <h2 class="section-title neon-text">Lo que dicen nuestros clientes</h2>
-            <div class="testimonials-slider">
-                <div class="testimonial-card">
-                    <div class="testimonial-content">
-                        <div class="quote-icon neon-icon">
-                            <i class="fas fa-quote-left"></i>
-                        </div>
-                        <p>Facundo transformó completamente nuestra presencia online. Su trabajo con IA nos permitió automatizar procesos que antes nos tomaban horas. ¡Altamente recomendado!</p>
-                    </div>
-                    <div class="testimonial-author">
-                        <img src="https://randomuser.me/api/portraits/women/43.jpg" alt="Cliente 1">
-                        <div>
-                            <h4>María González</h4>
-                            <span>CEO, TechSolutions</span>
-                        </div>
-                    </div>
-                    <div class="neon-border"></div>
-                </div>
-                <div class="testimonial-card">
-                    <div class="testimonial-content">
-                        <div class="quote-icon neon-icon">
-                            <i class="fas fa-quote-left"></i>
-                        </div>
-                        <p>El sitio web que desarrolló para nosotros superó todas las expectativas. Rápido, profesional y con un enfoque práctico que valoro mucho.</p>
-                    </div>
-                    <div class="testimonial-author">
-                        <img src="https://randomuser.me/api/portraits/men/32.jpg" alt="Cliente 2">
-                        <div>
-                            <h4>Juan Pérez</h4>
-                            <span>Director, MarketingPro</span>
-                        </div>
-                    </div>
-                    <div class="neon-border"></div>
-                </div>
-                
-                <div class="testimonial-card">
-                    <div class="testimonial-content">
-                        <div class="quote-icon neon-icon">
-                            <i class="fas fa-quote-left"></i>
-                        </div>
-                        <p>Las hojas de cálculo personalizadas que creó han ahorrado a mi equipo más de 20 horas semanales. Un verdadero profesional que entiende las necesidades del negocio.</p>
-                    </div>
-                    <div class="testimonial-author">
-                        <img src="https://randomuser.me/api/portraits/women/65.jpg" alt="Cliente 3">
-                        <div>
-                            <h4>Laura Martínez</h4>
-                            <span>Gerente Financiera</span>
-                        </div>
-                    </div>
-                    <div class="neon-border"></div>
-                </div>
-            </div>
-        </div>
-    </section>
--->
+              <div class="hero-actions">
+                <a href="proyectos.html" class="btn btn-primary">
+                  <span>Explorar proyectos</span>
+                  <span aria-hidden="true">→</span>
+                </a>
+                <a href="servicios.html" class="btn btn-ghost">
+                  <span>Ver servicios</span>
+                </a>
+                <a href="contacto.html" class="btn btn-link">
+                  <span>Iniciar consulta</span>
+                  <span aria-hidden="true">↗</span>
+                </a>
+              </div>
 
-    <!-- Contacto -->
-    <section id="contacto" class="section contact">
-        <div class="container">
-            <h2 class="section-title neon-text">Ponete en contacto</h2>
-            <div class="contact-grid">
-                <div class="contact-form">
-                   <iframe data-tally-src="https://tally.so/embed/nGAVOL?alignLeft=1&hideTitle=1&transparentBackground=1&dynamicHeight=1" loading="lazy" width="100%" height="276" frameborder="0" marginheight="0" marginwidth="0" title="Contáctame
-"></iframe>
-<script>var d=document,w="https://tally.so/widgets/embed.js",v=function(){"undefined"!=typeof Tally?Tally.loadEmbeds():d.querySelectorAll("iframe[data-tally-src]:not([src])").forEach((function(e){e.src=e.dataset.tallySrc}))};if("undefined"!=typeof Tally)v();else if(d.querySelector('script[src="'+w+'"]')==null){var s=d.createElement("script");s.src=w,s.onload=v,s.onerror=v,d.body.appendChild(s);}</script>
+              <div class="hero-metrics" aria-label="Indicadores clave de trabajo">
+                <div class="metric-chip">
+                  <span class="metric-value">+16</span>
+                  <span class="metric-label">Sitios desplegados</span>
                 </div>
-                <div class="contact-info">
-                    <div class="info-card">
-                        <div class="info-icon neon-icon">
-                            <i class="fas fa-envelope"></i>
-                        </div>
-                        <div>
-                            <h3>Email</h3>
-                            <a href="mailto:contacto@facundovillalbaweb.com" class="neon-link">Facuvillalbaweb@gmail.com</a>
-                        </div>
-                    </div>
-                    
-                    <div class="info-card">
-                        <div class="info-icon neon-icon">
-                            <i class="fab fa-whatsapp"></i>
-                        </div>
-                        <div>
-                            <h3>WhatsApp</h3>
-                            <a href="https://wa.me/543751340173" target="_blank" class="neon-link">+54 3751-340173</a>
-                        </div>
-                    </div>
-                    
-                    <div class="info-card">
-                        <div class="info-icon neon-icon">
-                            <i class="fas fa-map-marker-alt"></i>
-                        </div>
-                        <div>
-                            <h3>Ubicación</h3>
-                            <p class="neon-text">Posadas, Misiones, Argentina</p>
-                        </div>
-                    </div>
-                    
-                    <div class="social-links">
-                        <a href="https://www.linkedin.com/in/ramses-villalba/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn" class="neon-social"><i class="fab fa-linkedin-in"></i></a>
-                        <a href="https://www.github.com/Facuvillalbaweb/" target="_blank" rel="noopener noreferrer" aria-label="GitHub" class="neon-social"><i class="fab fa-github"></i></a>
-                        <a href="https://www.instagram.com/facuvillalba111/" target="_blank" rel="noopener noreferrer" aria-label="Instagram" class="neon-social"><i class="fab fa-instagram"></i></a>
-                    </div>
+                <div class="metric-chip">
+                  <span class="metric-value">60 FPS</span>
+                  <span class="metric-label">Animación nativa</span>
                 </div>
+                <div class="metric-chip">
+                  <span class="metric-value">100%</span>
+                  <span class="metric-label">Código limpio y modular</span>
+                </div>
+              </div>
             </div>
-        </div>
-    </section>
 
-    <!-- Cookie Consent Banner -->
-    <div id="cookie-banner" class="cookie-banner">
-        <div class="container">
-            <p>Utilizamos cookies para mejorar tu experiencia en nuestro sitio. Al continuar, aceptas nuestro uso de cookies.</p>
-            <button id="cookie-accept-btn" class="btn btn-primary btn-neon">Aceptar</button>
+            <div class="hero-visual">
+              <article class="portrait-card">
+                <div class="portrait-frame">
+                  <img
+                    src="images/facundo-villalba.webp"
+                    alt="Retrato de Facundo Villalba, Desarrollador Frontend y Diseñador Web"
+                    width="718"
+                    height="764"
+                    fetchpriority="high"
+                    decoding="async"
+                  >
+                </div>
+                <div class="portrait-caption">
+                  <div>
+                    <div class="portrait-name">Facundo Villalba</div>
+                    <div class="portrait-loc">Argentina · Remoto Global</div>
+                  </div>
+                  <a href="contacto.html" class="portrait-tag portrait-tag-link" title="Iniciar consulta directa">Respuesta &lt; 24h ↗</a>
+                </div>
+              </article>
+            </div>
+          </section>
         </div>
-    </div>
+      </div>
+    </main>
 
-    <!-- Footer -->
-    <footer class="footer">
-        <div class="container">
-            <div class="footer-grid">
-                <div class="footer-col">
-                    <a href="index.html" class="logo">
-                        <span class="logo-text">FV</span>
-                        <span class="logo-highlight">WEB</span>
-                    </a>
-                    <p>Desarrollo web inteligente, soluciones prácticas y resultados efectivos.</p>
-                </div>
-                
-                <div class="fo oter-col">
-                    <h3>Navegación</h3>
-                    <ul>
-                        <li><a href="#inicio" class="neon-link">Inicio</a></li>
-                        <li><a href="#sobre-nosotros" class="neon-link">Sobre mí</a></li>
-                        <li><a href="#servicios" class="neon-link">Servicios</a></li>
-                        <li><a href="#portfolio" class="neon-link">Portfolio</a></li>
-                        <li><a href="#contacto" class="neon-link">Contacto</a></li>
-                    </ul>
-                </div>
-                
-                <div class="footer-col">
-                    <h3>Servicios</h3>
-                    <ul>
-                        <li><a href="#" class="neon-link">Desarrollo Web</a></li>
-                        <li><a href="#" class="neon-link">Soluciones con IA</a></li>
-                        <li><a href="#" class="neon-link">Automatización</a></li>
-                        <li><a href="#" class="neon-link">Consultoría</a></li>
-                    </ul>
-                </div>
-                
-                <div class="footer-col">
-                    <h3>Contacto</h3>
-                    <ul>
-                        <li><a href="mailto:contacto@facundovillalbaweb.com" class="neon-link">Email</a></li>
-                        <li><a href="https://wa.me/5491122334455" target="_blank" rel="noopener noreferrer" class="neon-link">WhatsApp</a></li>
-                        <li><a href="#" target="_blank" rel="noopener noreferrer" class="neon-link">LinkedIn</a></li>
-                    </ul>
-                </div>
-            </div>
-            
-            <div class="footer-bottom">
-                <p>&copy; 2025 Facundo Villalba Web. Todos los derechos reservados.</p>
-                <div class="legal-links">
-                    <a href="privacidad.html" target="_blank" rel="noopener noreferrer" class="neon-link">Política de privacidad</a>
-                    <a href="terminos.html" target="_blank" rel="noopener noreferrer" class="neon-link">Términos y condiciones</a>
-                </div>
-            </div>
+    <!-- Micro-Footer -->
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <span>© 2026 Facu Villalba WEB<span class="footer-copy-extra"> · Desarrollo Frontend &amp; UI</span></span>
+        <div class="footer-links">
+          <a href="privacidad.html">Privacidad</a>
+          <a href="terminos.html">Términos</a>
         </div>
+      </div>
     </footer>
+  </div>
 
-    <script src="script.js"></script>
+  <!-- Botón Flotante de WhatsApp -->
+  <a
+    href="https://wa.me/543751340173?text=Hola%20Facu%2C%20vi%20tu%20sitio%20web%20y%20quiero%20hacerte%20una%20consulta."
+    class="whatsapp-fab"
+    target="_blank"
+    rel="noopener noreferrer"
+    aria-label="Contactar por WhatsApp al +54 3751 340173"
+  >
+    <svg class="whatsapp-icon" viewBox="0 0 24 24" width="20" height="20" fill="currentColor" aria-hidden="true">
+      <path d="M12.03 2C6.51 2 2.04 6.47 2.04 11.99c0 1.76.46 3.48 1.33 4.99L2 22l5.16-1.35a9.95 9.95 0 0 0 4.87 1.24h.01c5.52 0 9.99-4.47 9.99-9.99 0-2.67-1.04-5.18-2.93-7.07A9.93 9.93 0 0 0 12.03 2Zm5.82 14.12c-.24.68-1.41 1.3-1.97 1.38-.51.08-1.15.11-1.86-.12-.43-.14-.98-.32-1.69-.63-2.97-1.28-4.91-4.27-5.06-4.47-.15-.2-1.21-1.61-1.21-3.07 0-1.46.76-2.18 1.03-2.48.27-.3.6-.37.8-.37.2 0 .4 0 .57.01.18.01.43-.07.67.51.25.6.84 2.06.91 2.21.08.15.13.33.03.53-.1.2-.15.32-.3.5-.15.17-.31.39-.45.52-.15.15-.3.31-.13.61.17.3.77 1.27 1.65 2.05 1.13 1.01 2.09 1.32 2.39 1.47.3.15.47.13.65-.08.17-.2.75-.87.95-1.17.2-.3.4-.25.67-.15.28.1 1.75.83 2.05.98.3.15.5.22.57.35.08.12.08.72-.16 1.4Z"/>
+    </svg>
+    <span class="whatsapp-fab-label">WhatsApp</span>
+  </a>
+
+  <script src="script.js" defer></script>
 </body>
 </html>

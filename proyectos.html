@@ -1,0 +1,675 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Proyectos — Facu Villalba WEB</title>
+  <meta name="description" content="Selección de sitios web desarrollados por Facu Villalba WEB para estudios jurídicos, consultoras, profesionales de la salud, turismo y fitness.">
+  <meta name="theme-color" content="#060814">
+  <meta name="color-scheme" content="dark">
+
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="es_AR">
+  <meta property="og:site_name" content="Facu Villalba WEB">
+  <meta property="og:title" content="Proyectos — Facu Villalba WEB">
+  <meta property="og:description" content="Galería de desarrollos web a medida para estudios jurídicos, consultoras, salud, turismo y fitness.">
+  <meta property="og:image" content="images/og-share.png">
+  <meta property="og:image:type" content="image/png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Facu Villalba WEB — Desarrollo Frontend y Diseño Web">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Proyectos — Facu Villalba WEB">
+  <meta name="twitter:description" content="Galería de desarrollos web a medida para estudios, consultoras, salud, turismo y fitness.">
+  <meta name="twitter:image" content="images/og-share.png">
+  <meta name="twitter:image:alt" content="Facu Villalba WEB — Desarrollo Frontend y Diseño Web">
+  <link rel="image_src" href="images/og-share.png">
+
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="normalize.css">
+  <link rel="stylesheet" href="style.css">
+
+  <script>
+    (() => {
+      try {
+        const ref = document.referrer;
+        const externalRef = Boolean(
+          ref &&
+          location.protocol.startsWith("http") &&
+          new URL(ref).origin !== location.origin
+        );
+        const entered =
+          sessionStorage.getItem("fv_site_entered") === "1" ||
+          window.name === "fv_site_entered";
+        if (!entered || externalRef) {
+          document.documentElement.classList.add("has-preloader");
+        }
+      } catch {
+        document.documentElement.classList.add("has-preloader");
+      }
+    })();
+  </script>
+</head>
+<body>
+  <a href="#mainContent" class="skip-link">Saltar al contenido principal</a>
+
+  <div class="site-preloader" id="sitePreloader" role="status" aria-live="polite" aria-label="Cargando Facu Villalba WEB">
+    <div class="preloader-core">
+      <div class="preloader-emblem">
+        <svg class="preloader-ring" viewBox="0 0 96 96" aria-hidden="true">
+          <rect x="3" y="3" width="90" height="90" rx="24" pathLength="100"></rect>
+        </svg>
+        <span class="preloader-fv">FV</span>
+        <span class="preloader-divider" aria-hidden="true"></span>
+        <span class="preloader-web">WEB</span>
+      </div>
+      <div class="preloader-wordmark" aria-hidden="true">
+        Facu Villalba <span>WEB</span>
+      </div>
+      <div class="preloader-bar-wrap" aria-hidden="true">
+        <div class="preloader-bar-fill" id="preloaderBarFill"></div>
+      </div>
+      <span class="preloader-percent" id="preloaderPercent" aria-hidden="true">00%</span>
+    </div>
+  </div>
+
+  <div class="ambient-canvas" aria-hidden="true">
+    <div class="ambient-orb ambient-orb--blue"></div>
+    <div class="ambient-orb ambient-orb--purple"></div>
+    <div class="ambient-grid"></div>
+  </div>
+
+  <dialog class="mobile-drawer" id="mobileDrawer" closedby="any" aria-label="Menú principal móvil">
+    <div class="mobile-drawer-inner">
+      <div class="mobile-drawer-top">
+        <div class="brand-lockup-static">
+          <span class="brand-mark" aria-hidden="true">
+            <span class="brand-mark-fv">FV</span>
+            <span class="brand-mark-web">WEB</span>
+          </span>
+          <span class="brand-name">Facu Villalba <span class="brand-web">WEB</span></span>
+        </div>
+        <button type="button" class="nav-toggle is-open mobile-drawer-close" id="mobileDrawerClose" aria-label="Cerrar menú de navegación" autofocus>
+          <span class="burger-orbit" aria-hidden="true">
+            <span class="burger-bar burger-bar--top"></span>
+            <span class="burger-bar burger-bar--mid"></span>
+            <span class="burger-bar burger-bar--bot"></span>
+          </span>
+        </button>
+      </div>
+      <ul class="mobile-nav-list">
+        <li class="mobile-nav-item"><a href="index.html" class="mobile-nav-link"><span>Inicio</span><span class="mobile-nav-index">01</span></a></li>
+        <li class="mobile-nav-item"><a href="proyectos.html" class="mobile-nav-link is-active" aria-current="page"><span>Proyectos</span><span class="mobile-nav-index">02</span></a></li>
+        <li class="mobile-nav-item"><a href="servicios.html" class="mobile-nav-link"><span>Servicios</span><span class="mobile-nav-index">03</span></a></li>
+        <li class="mobile-nav-item"><a href="contacto.html" class="mobile-nav-link"><span>Contacto</span><span class="mobile-nav-index">04</span></a></li>
+      </ul>
+      <div class="mobile-drawer-meta">
+        <a href="privacidad.html">Privacidad</a>
+        <span>·</span>
+        <a href="terminos.html">Términos</a>
+      </div>
+    </div>
+  </dialog>
+
+  <div class="app-shell">
+    <header class="site-header">
+      <div class="container header-inner">
+        <a href="index.html" class="brand" aria-label="Facu Villalba WEB — Inicio">
+          <span class="brand-mark" aria-hidden="true">
+            <span class="brand-mark-fv">FV</span>
+            <span class="brand-mark-web">WEB</span>
+          </span>
+          <span class="brand-text">
+            <span class="brand-name">Facu Villalba <span class="brand-web">WEB</span></span>
+            <span class="brand-role">Frontend &amp; Diseño Web</span>
+          </span>
+        </a>
+
+        <nav class="desktop-nav" aria-label="Navegación principal">
+          <a href="index.html" class="nav-link"><span class="nav-dot"></span>Inicio</a>
+          <a href="proyectos.html" class="nav-link is-active" aria-current="page"><span class="nav-dot"></span>Proyectos</a>
+          <a href="servicios.html" class="nav-link"><span class="nav-dot"></span>Servicios</a>
+          <a href="contacto.html" class="nav-link"><span class="nav-dot"></span>Contacto</a>
+        </nav>
+
+        <button
+          type="button"
+          class="nav-toggle"
+          id="navToggle"
+          aria-expanded="false"
+          aria-controls="mobileDrawer"
+          aria-label="Abrir menú de navegación"
+        >
+          <span class="burger-orbit" aria-hidden="true">
+            <span class="burger-bar burger-bar--top"></span>
+            <span class="burger-bar burger-bar--mid"></span>
+            <span class="burger-bar burger-bar--bot"></span>
+          </span>
+        </button>
+      </div>
+    </header>
+
+    <main class="site-main" id="mainContent" tabindex="-1">
+      <div class="container page-frame">
+        <div class="section-head">
+          <div>
+            <span class="pill-badge">Archivo seleccionado · 16 desarrollos</span>
+            <h1 class="section-title">Proyectos realizados</h1>
+          </div>
+
+          <div class="filter-strip custom-scroll" role="group" aria-label="Filtrar proyectos por categoría">
+            <button type="button" class="filter-btn is-active" data-filter="all" aria-pressed="true">
+              <span>Todos</span>
+              <span class="filter-count">16</span>
+            </button>
+            <button type="button" class="filter-btn" data-filter="corporativo" aria-pressed="false">
+              <span>Corporativo &amp; Legal</span>
+              <span class="filter-count">5</span>
+            </button>
+            <button type="button" class="filter-btn" data-filter="salud" aria-pressed="false">
+              <span>Salud &amp; Bienestar</span>
+              <span class="filter-count">4</span>
+            </button>
+            <button type="button" class="filter-btn" data-filter="turismo" aria-pressed="false">
+              <span>Turismo &amp; Gastronomía</span>
+              <span class="filter-count">4</span>
+            </button>
+            <button type="button" class="filter-btn" data-filter="fitness" aria-pressed="false">
+              <span>Fitness &amp; Deporte</span>
+              <span class="filter-count">3</span>
+            </button>
+          </div>
+          <span id="filterStatus" class="visually-hidden" role="status" aria-live="polite">Mostrando 16 proyectos</span>
+        </div>
+
+        <!-- Contenedor con scroll interno vertical -->
+        <div class="page-scroll-box custom-scroll">
+          <section class="projects-grid" aria-label="Galería de proyectos">
+            <article class="project-card" data-project-id="total-salud" data-category="salud" data-quote-type="sitio-web" data-url="https://totaleintegralsalud.com.ar/" data-detail="Plataforma institucional para la obra social Total e Integral Salud con cobertura médica nacional, buscador interactivo de 14 cartillas médicas PDF por zona, preguntas frecuentes desplegables, SEO estructurado y canales directos de atención 24 hs.">
+              <div class="project-thumb">
+                <span class="project-category-pill">Salud &amp; Bienestar</span>
+                <img src="images/images-proyects/item-totalsalud.webp" alt="Sitio web Total e Integral Salud — Obra Social con Cobertura Nacional" width="1768" height="889" fetchpriority="high" decoding="async">
+              </div>
+              <div class="project-body">
+                <div class="project-header-row">
+                  <h2 class="project-title">
+                    <button type="button" class="project-card-trigger">Total e Integral Salud</button>
+                  </h2>
+                  <span class="project-arrow" aria-hidden="true">↗</span>
+                </div>
+                <p class="project-summary">Portal institucional de obra social con cobertura nacional, buscador de cartillas médicas por zona y atención directa.</p>
+                <div class="project-card-footer">
+                  <div class="project-tags">
+                    <span class="tech-tag">UI/UX Salud</span>
+                    <span class="tech-tag">Buscador JS</span>
+                    <span class="tech-tag">SEO</span>
+                  </div>
+                  <a href="https://totaleintegralsalud.com.ar/" class="project-visit-btn" target="_blank" rel="noopener noreferrer" aria-label="Visitar sitio web de Total e Integral Salud (abre en nueva pestaña)">
+                    <span>Visitar sitio</span>
+                    <span aria-hidden="true">↗</span>
+                  </a>
+                </div>
+              </div>
+            </article>
+
+            <article class="project-card" data-project-id="ak-consulting" data-category="corporativo" data-quote-type="sitio-web" data-url="https://akconsulting.com.ar/" data-detail="Plataforma institucional diseñada para AK Consulting con foco en claridad ejecutiva, arquitectura SEO técnica y conversión de consultas B2B.">
+              <div class="project-thumb">
+                <span class="project-category-pill">Corporativo &amp; Legal</span>
+                <img src="images/images-proyects/item-akconsulting.png" alt="Sitio web AK Consulting" width="1919" height="956" decoding="async">
+              </div>
+              <div class="project-body">
+                <div class="project-header-row">
+                  <h2 class="project-title">
+                    <button type="button" class="project-card-trigger">AK Consulting</button>
+                  </h2>
+                  <span class="project-arrow" aria-hidden="true">↗</span>
+                </div>
+                <p class="project-summary">Sitio corporativo de consultoría estratégica con estructura limpia y captación directa.</p>
+                <div class="project-card-footer">
+                  <div class="project-tags">
+                    <span class="tech-tag">HTML5</span>
+                    <span class="tech-tag">CSS Modular</span>
+                    <span class="tech-tag">SEO</span>
+                  </div>
+                  <a href="https://akconsulting.com.ar/" class="project-visit-btn" target="_blank" rel="noopener noreferrer" aria-label="Visitar sitio web de AK Consulting (abre en nueva pestaña)">
+                    <span>Visitar sitio</span>
+                    <span aria-hidden="true">↗</span>
+                  </a>
+                </div>
+              </div>
+            </article>
+
+            <article class="project-card" data-project-id="estudio-ymr" data-category="corporativo" data-quote-type="sitio-web" data-url="https://estudioymr.github.io/EstudioYMR/" data-detail="Portal profesional para Estudio YMR orientado a transmitir solidez jurídica, áreas de práctica ordenadas y contacto ágil desde dispositivos móviles.">
+              <div class="project-thumb">
+                <span class="project-category-pill">Corporativo &amp; Legal</span>
+                <img src="images/images-proyects/item-estudioymr.png" alt="Sitio web Estudio YMR" width="1919" height="957" decoding="async">
+              </div>
+              <div class="project-body">
+                <div class="project-header-row">
+                  <h2 class="project-title">
+                    <button type="button" class="project-card-trigger">Estudio YMR</button>
+                  </h2>
+                  <span class="project-arrow" aria-hidden="true">↗</span>
+                </div>
+                <p class="project-summary">Identidad digital sobria y jerarquía editorial para estudio profesional.</p>
+                <div class="project-card-footer">
+                  <div class="project-tags">
+                    <span class="tech-tag">UI/UX</span>
+                    <span class="tech-tag">Responsive</span>
+                    <span class="tech-tag">Vanilla JS</span>
+                  </div>
+                  <a href="https://estudioymr.github.io/EstudioYMR/" class="project-visit-btn" target="_blank" rel="noopener noreferrer" aria-label="Visitar sitio web de Estudio YMR (abre en nueva pestaña)">
+                    <span>Visitar sitio</span>
+                    <span aria-hidden="true">↗</span>
+                  </a>
+                </div>
+              </div>
+            </article>
+
+            <article class="project-card" data-project-id="contanet" data-category="corporativo" data-quote-type="sitio-web" data-url="https://contanetestudio.github.io/EstudioContanet/" data-detail="Web comercial y corporativa para Contanet con presentación clara de servicios contables, planes y canales de asesoramiento inmediato.">
+              <div class="project-thumb">
+                <span class="project-category-pill">Corporativo &amp; Legal</span>
+                <img src="images/images-proyects/item-contanet.png" alt="Sitio web Contanet" width="1919" height="956" loading="lazy" decoding="async">
+              </div>
+              <div class="project-body">
+                <div class="project-header-row">
+                  <h2 class="project-title">
+                    <button type="button" class="project-card-trigger">Contanet</button>
+                  </h2>
+                  <span class="project-arrow" aria-hidden="true">↗</span>
+                </div>
+                <p class="project-summary">Plataforma de servicios contables y gestión empresarial con lectura rápida.</p>
+                <div class="project-card-footer">
+                  <div class="project-tags">
+                    <span class="tech-tag">Frontend</span>
+                    <span class="tech-tag">Performance</span>
+                  </div>
+                  <a href="https://contanetestudio.github.io/EstudioContanet/" class="project-visit-btn" target="_blank" rel="noopener noreferrer" aria-label="Visitar sitio web de Contanet (abre en nueva pestaña)">
+                    <span>Visitar sitio</span>
+                    <span aria-hidden="true">↗</span>
+                  </a>
+                </div>
+              </div>
+            </article>
+
+            <article class="project-card" data-project-id="estudio-juridico" data-category="corporativo" data-quote-type="landing" data-url="https://facuvillalbaweb.github.io/Rodriguez-Asociados/" data-detail="Diseño web institucional para firma de abogados con enfoque en autoridad visual, tiempos de carga mínimos y accesibilidad multidispositivo.">
+              <div class="project-thumb">
+                <span class="project-category-pill">Corporativo &amp; Legal</span>
+                <img src="images/images-proyects/item-abogados.png" alt="Sitio web Estudio Jurídico Integral" width="1905" height="953" loading="lazy" decoding="async">
+              </div>
+              <div class="project-body">
+                <div class="project-header-row">
+                  <h2 class="project-title">
+                    <button type="button" class="project-card-trigger">Estudio Jurídico Integral</button>
+                  </h2>
+                  <span class="project-arrow" aria-hidden="true">↗</span>
+                </div>
+                <p class="project-summary">Landing institucional orientada a consultas legales y presentación de especialidades.</p>
+                <div class="project-card-footer">
+                  <div class="project-tags">
+                    <span class="tech-tag">HTML5</span>
+                    <span class="tech-tag">CSS Grid</span>
+                  </div>
+                  <a href="https://facuvillalbaweb.github.io/Rodriguez-Asociados/" class="project-visit-btn" target="_blank" rel="noopener noreferrer" aria-label="Visitar sitio web de Estudio Jurídico Integral (abre en nueva pestaña)">
+                    <span>Visitar sitio</span>
+                    <span aria-hidden="true">↗</span>
+                  </a>
+                </div>
+              </div>
+            </article>
+
+            <article class="project-card" data-project-id="compania-usa" data-category="corporativo" data-quote-type="sitio-web" data-url="https://tucompaniaenusa.github.io/TuCompaniaEnUSA/" data-detail="Sitio corporativo internacional diseñado para presentar soluciones comerciales y estructura operativa en el mercado estadounidense.">
+              <div class="project-thumb">
+                <span class="project-category-pill">Corporativo &amp; Legal</span>
+                <img src="images/images-proyects/item-companiausa.png" alt="Sitio web Compañía USA" width="1919" height="956" loading="lazy" decoding="async">
+              </div>
+              <div class="project-body">
+                <div class="project-header-row">
+                  <h2 class="project-title">
+                    <button type="button" class="project-card-trigger">Compañía USA</button>
+                  </h2>
+                  <span class="project-arrow" aria-hidden="true">↗</span>
+                </div>
+                <p class="project-summary">Arquitectura web internacional de estética limpia y navegación directa.</p>
+                <div class="project-card-footer">
+                  <div class="project-tags">
+                    <span class="tech-tag">UI Design</span>
+                    <span class="tech-tag">Vanilla JS</span>
+                  </div>
+                  <a href="https://tucompaniaenusa.github.io/TuCompaniaEnUSA/" class="project-visit-btn" target="_blank" rel="noopener noreferrer" aria-label="Visitar sitio web de Compañía USA (abre en nueva pestaña)">
+                    <span>Visitar sitio</span>
+                    <span aria-hidden="true">↗</span>
+                  </a>
+                </div>
+              </div>
+            </article>
+
+            <article class="project-card" data-project-id="consultorio-psicologico" data-category="salud" data-quote-type="sitio-web" data-url="https://psicologafernanda.carrd.co/" data-detail="Sitio personal para profesional de la psicología con paleta serena, información clara sobre modalidades de atención y reserva sencilla de turnos.">
+              <div class="project-thumb">
+                <span class="project-category-pill">Salud &amp; Bienestar</span>
+                <img src="images/images-proyects/item-psicologa.jpg" alt="Sitio web Consultorio Psicológico" width="1911" height="990" loading="lazy" decoding="async">
+              </div>
+              <div class="project-body">
+                <div class="project-header-row">
+                  <h2 class="project-title">
+                    <button type="button" class="project-card-trigger">Consultorio Psicológico</button>
+                  </h2>
+                  <span class="project-arrow" aria-hidden="true">↗</span>
+                </div>
+                <p class="project-summary">Experiencia web cálida y accesible para atención clínica presencial y online.</p>
+                <div class="project-card-footer">
+                  <div class="project-tags">
+                    <span class="tech-tag">UX Serena</span>
+                    <span class="tech-tag">Mobile First</span>
+                  </div>
+                  <a href="https://psicologafernanda.carrd.co/" class="project-visit-btn" target="_blank" rel="noopener noreferrer" aria-label="Visitar sitio web de Consultorio Psicológico (abre en nueva pestaña)">
+                    <span>Visitar sitio</span>
+                    <span aria-hidden="true">↗</span>
+                  </a>
+                </div>
+              </div>
+            </article>
+
+            <article class="project-card" data-project-id="espacio-psicopedagogico" data-category="salud" data-quote-type="sitio-web" data-url="https://facuvillalbaweb.github.io/PsicopedagogaPaula/" data-detail="Plataforma informativa para consultorio de psicopedagogía con secciones claras para familias, instituciones educativas y solicitud de entrevistas.">
+              <div class="project-thumb">
+                <span class="project-category-pill">Salud &amp; Bienestar</span>
+                <img src="images/images-proyects/item-psicopedagoga.png" alt="Sitio web Espacio Psicopedagógico" width="1903" height="950" loading="lazy" decoding="async">
+              </div>
+              <div class="project-body">
+                <div class="project-header-row">
+                  <h2 class="project-title">
+                    <button type="button" class="project-card-trigger">Espacio Psicopedagógico</button>
+                  </h2>
+                  <span class="project-arrow" aria-hidden="true">↗</span>
+                </div>
+                <p class="project-summary">Interfaz empática y ordenada para acompañamiento educativo y familiar.</p>
+                <div class="project-card-footer">
+                  <div class="project-tags">
+                    <span class="tech-tag">Accesibilidad</span>
+                    <span class="tech-tag">CSS3</span>
+                  </div>
+                  <a href="https://facuvillalbaweb.github.io/PsicopedagogaPaula/" class="project-visit-btn" target="_blank" rel="noopener noreferrer" aria-label="Visitar sitio web de Espacio Psicopedagógico (abre en nueva pestaña)">
+                    <span>Visitar sitio</span>
+                    <span aria-hidden="true">↗</span>
+                  </a>
+                </div>
+              </div>
+            </article>
+
+            <article class="project-card" data-project-id="amatista-bienestar" data-category="salud" data-quote-type="landing" data-url="https://amatistahotel.com" data-detail="Sitio web sensorial para Amatista con estética armónica, catálogo de terapias y micro-interacciones suaves que acompañan la identidad de marca.">
+              <div class="project-thumb">
+                <span class="project-category-pill">Salud &amp; Bienestar</span>
+                <img src="images/images-proyects/item.amatista.png" alt="Sitio web Amatista Bienestar" width="1902" height="955" loading="lazy" decoding="async">
+              </div>
+              <div class="project-body">
+                <div class="project-header-row">
+                  <h2 class="project-title">
+                    <button type="button" class="project-card-trigger">Amatista Bienestar</button>
+                  </h2>
+                  <span class="project-arrow" aria-hidden="true">↗</span>
+                </div>
+                <p class="project-summary">Diseño atmosférico y relajante para espacio de bienestar integral.</p>
+                <div class="project-card-footer">
+                  <div class="project-tags">
+                    <span class="tech-tag">Identidad Visual</span>
+                    <span class="tech-tag">Animación UI</span>
+                  </div>
+                  <a href="https://amatistahotel.com" class="project-visit-btn" target="_blank" rel="noopener noreferrer" aria-label="Visitar sitio web de Amatista Bienestar (abre en nueva pestaña)">
+                    <span>Visitar sitio</span>
+                    <span aria-hidden="true">↗</span>
+                  </a>
+                </div>
+              </div>
+            </article>
+
+            <article class="project-card" data-project-id="alojamiento-calamuchita" data-category="turismo" data-quote-type="landing" data-url="https://facuvillalbaweb.github.io/Caba-aCalamuchita/" data-detail="Landing turística para complejo en Calamuchita con galería visual optimizada, detalle de comodidades y consulta rápida de disponibilidad.">
+              <div class="project-thumb">
+                <span class="project-category-pill">Turismo &amp; Gastronomía</span>
+                <img src="images/images-proyects/item-calamuchita.png" alt="Sitio web Alojamiento Calamuchita" width="1898" height="949" loading="lazy" decoding="async">
+              </div>
+              <div class="project-body">
+                <div class="project-header-row">
+                  <h2 class="project-title">
+                    <button type="button" class="project-card-trigger">Alojamiento Calamuchita</button>
+                  </h2>
+                  <span class="project-arrow" aria-hidden="true">↗</span>
+                </div>
+                <p class="project-summary">Vitrina turística inmersiva con foco en reservas directas sin intermediarios.</p>
+                <div class="project-card-footer">
+                  <div class="project-tags">
+                    <span class="tech-tag">Optimización WebP</span>
+                    <span class="tech-tag">Landing</span>
+                  </div>
+                  <a href="https://facuvillalbaweb.github.io/Caba-aCalamuchita/" class="project-visit-btn" target="_blank" rel="noopener noreferrer" aria-label="Visitar sitio web de Alojamiento Calamuchita (abre en nueva pestaña)">
+                    <span>Visitar sitio</span>
+                    <span aria-hidden="true">↗</span>
+                  </a>
+                </div>
+              </div>
+            </article>
+
+            <article class="project-card" data-project-id="turismo-argentina" data-category="turismo" data-quote-type="sitio-web" data-url="https://facuvillalbaweb.github.io/turismoarg/" data-detail="Portal de experiencias y destinos en Argentina con estructura visual atractiva, itinerarios destacados y navegación fluida.">
+              <div class="project-thumb">
+                <span class="project-category-pill">Turismo &amp; Gastronomía</span>
+                <img src="images/images-proyects/item-turismoarg.png" alt="Sitio web Turismo Argentina" width="1901" height="950" loading="lazy" decoding="async">
+              </div>
+              <div class="project-body">
+                <div class="project-header-row">
+                  <h2 class="project-title">
+                    <button type="button" class="project-card-trigger">Turismo Argentina</button>
+                  </h2>
+                  <span class="project-arrow" aria-hidden="true">↗</span>
+                </div>
+                <p class="project-summary">Catálogo visual de destinos y paquetes turísticos con alto impacto visual.</p>
+                <div class="project-card-footer">
+                  <div class="project-tags">
+                    <span class="tech-tag">HTML5</span>
+                    <span class="tech-tag">Vanilla JS</span>
+                  </div>
+                  <a href="https://facuvillalbaweb.github.io/turismoarg/" class="project-visit-btn" target="_blank" rel="noopener noreferrer" aria-label="Visitar sitio web de Turismo Argentina (abre en nueva pestaña)">
+                    <span>Visitar sitio</span>
+                    <span aria-hidden="true">↗</span>
+                  </a>
+                </div>
+              </div>
+            </article>
+
+            <article class="project-card" data-project-id="destino-chascomus" data-category="turismo" data-quote-type="landing" data-url="https://guarderianauticachascomus.com" data-detail="Sitio promocional para escapadas en Chascomús con diseño editorial limpio, puntos de interés y contacto directo desde smartphones.">
+              <div class="project-thumb">
+                <span class="project-category-pill">Turismo &amp; Gastronomía</span>
+                <img src="images/images-proyects/item.chascomus.png" alt="Sitio web Destino Chascomús" width="1904" height="955" loading="lazy" decoding="async">
+              </div>
+              <div class="project-body">
+                <div class="project-header-row">
+                  <h2 class="project-title">
+                    <button type="button" class="project-card-trigger">Destino Chascomús</button>
+                  </h2>
+                  <span class="project-arrow" aria-hidden="true">↗</span>
+                </div>
+                <p class="project-summary">Guía visual de estadías y actividades locales con carga instantánea.</p>
+                <div class="project-card-footer">
+                  <div class="project-tags">
+                    <span class="tech-tag">Responsive</span>
+                    <span class="tech-tag">SEO Local</span>
+                  </div>
+                  <a href="https://guarderianauticachascomus.com" class="project-visit-btn" target="_blank" rel="noopener noreferrer" aria-label="Visitar sitio web de Destino Chascomús (abre en nueva pestaña)">
+                    <span>Visitar sitio</span>
+                    <span aria-hidden="true">↗</span>
+                  </a>
+                </div>
+              </div>
+            </article>
+
+            <article class="project-card" data-project-id="cocina-sabores" data-category="turismo" data-quote-type="landing" data-url="https://facuvillalbaweb.github.io/LandingEbookCocina/" data-detail="Web gastronómica con presentación curada de carta, propuesta culinaria y sistema de pedidos/reservas adaptado a móviles.">
+              <div class="project-thumb">
+                <span class="project-category-pill">Turismo &amp; Gastronomía</span>
+                <img src="images/images-proyects/item-cocina.png" alt="Sitio web Cocina y Sabores" width="1900" height="951" loading="lazy" decoding="async">
+              </div>
+              <div class="project-body">
+                <div class="project-header-row">
+                  <h2 class="project-title">
+                    <button type="button" class="project-card-trigger">Cocina &amp; Sabores</button>
+                  </h2>
+                  <span class="project-arrow" aria-hidden="true">↗</span>
+                </div>
+                <p class="project-summary">Carta digital y presencia web de alto contraste para marca gastronómica.</p>
+                <div class="project-card-footer">
+                  <div class="project-tags">
+                    <span class="tech-tag">UI/UX</span>
+                    <span class="tech-tag">CSS Grid</span>
+                  </div>
+                  <a href="https://facuvillalbaweb.github.io/LandingEbookCocina/" class="project-visit-btn" target="_blank" rel="noopener noreferrer" aria-label="Visitar sitio web de Cocina y Sabores (abre en nueva pestaña)">
+                    <span>Visitar sitio</span>
+                    <span aria-hidden="true">↗</span>
+                  </a>
+                </div>
+              </div>
+            </article>
+
+            <article class="project-card" data-project-id="blackforce-training" data-category="fitness" data-quote-type="landing" data-url="https://facuvillalbaweb.github.io/GimnasioBlackforce/" data-detail="Landing de alto impacto para Blackforce enfocada en programas de entrenamiento, membresías y conversión directa de nuevos alumnos.">
+              <div class="project-thumb">
+                <span class="project-category-pill">Fitness &amp; Deporte</span>
+                <img src="images/images-proyects/item-blackforce.png" alt="Sitio web Blackforce Training" width="1903" height="952" loading="lazy" decoding="async">
+              </div>
+              <div class="project-body">
+                <div class="project-header-row">
+                  <h2 class="project-title">
+                    <button type="button" class="project-card-trigger">Blackforce Training</button>
+                  </h2>
+                  <span class="project-arrow" aria-hidden="true">↗</span>
+                </div>
+                <p class="project-summary">Sitio dinámico de entrenamiento con presentación clara de planes y horarios.</p>
+                <div class="project-card-footer">
+                  <div class="project-tags">
+                    <span class="tech-tag">Dark UI</span>
+                    <span class="tech-tag">Conversión</span>
+                  </div>
+                  <a href="https://facuvillalbaweb.github.io/GimnasioBlackforce/" class="project-visit-btn" target="_blank" rel="noopener noreferrer" aria-label="Visitar sitio web de Blackforce Training (abre en nueva pestaña)">
+                    <span>Visitar sitio</span>
+                    <span aria-hidden="true">↗</span>
+                  </a>
+                </div>
+              </div>
+            </article>
+
+            <article class="project-card" data-project-id="mistica-gym" data-category="fitness" data-quote-type="sitio-web" data-url="https://misticagym.com" data-detail="Web institucional para Mística Gym con identidad visual fuerte, grilla de actividades y experiencia optimizada para dispositivos móviles.">
+              <div class="project-thumb">
+                <span class="project-category-pill">Fitness &amp; Deporte</span>
+                <img src="images/images-proyects/item-misticagym.png" alt="Sitio web Mística Gym" width="1900" height="947" loading="lazy" decoding="async">
+              </div>
+              <div class="project-body">
+                <div class="project-header-row">
+                  <h2 class="project-title">
+                    <button type="button" class="project-card-trigger">Mística Gym</button>
+                  </h2>
+                  <span class="project-arrow" aria-hidden="true">↗</span>
+                </div>
+                <p class="project-summary">Presencia digital integral para centro de entrenamiento y bienestar físico.</p>
+                <div class="project-card-footer">
+                  <div class="project-tags">
+                    <span class="tech-tag">Frontend</span>
+                    <span class="tech-tag">60 FPS</span>
+                  </div>
+                  <a href="https://misticagym.com" class="project-visit-btn" target="_blank" rel="noopener noreferrer" aria-label="Visitar sitio web de Mística Gym (abre en nueva pestaña)">
+                    <span>Visitar sitio</span>
+                    <span aria-hidden="true">↗</span>
+                  </a>
+                </div>
+              </div>
+            </article>
+
+            <article class="project-card" data-project-id="fitlife-studio" data-category="fitness" data-quote-type="landing" data-url="https://facuvillalbaweb.github.io/GimnasioFitlife/" data-detail="Plataforma para FitLife orientada a hábitos saludables, planes personalizados y suscripción rápida desde cualquier navegador.">
+              <div class="project-thumb">
+                <span class="project-category-pill">Fitness &amp; Deporte</span>
+                <img src="images/images-proyects/item-fitlife.png" alt="Sitio web FitLife Studio" width="1904" height="954" loading="lazy" decoding="async">
+              </div>
+              <div class="project-body">
+                <div class="project-header-row">
+                  <h2 class="project-title">
+                    <button type="button" class="project-card-trigger">FitLife Studio</button>
+                  </h2>
+                  <span class="project-arrow" aria-hidden="true">↗</span>
+                </div>
+                <p class="project-summary">Interfaz moderna y energética para programas de entrenamiento y nutrición.</p>
+                <div class="project-card-footer">
+                  <div class="project-tags">
+                    <span class="tech-tag">HTML5</span>
+                    <span class="tech-tag">CSS3</span>
+                    <span class="tech-tag">JS</span>
+                  </div>
+                  <a href="https://facuvillalbaweb.github.io/GimnasioFitlife/" class="project-visit-btn" target="_blank" rel="noopener noreferrer" aria-label="Visitar sitio web de FitLife Studio (abre en nueva pestaña)">
+                    <span>Visitar sitio</span>
+                    <span aria-hidden="true">↗</span>
+                  </a>
+                </div>
+              </div>
+            </article>
+          </section>
+        </div>
+      </div>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <span>© 2026 Facu Villalba WEB<span class="footer-copy-extra"> · Desarrollo Frontend &amp; UI</span></span>
+        <div class="footer-links">
+          <a href="privacidad.html">Privacidad</a>
+          <a href="terminos.html">Términos</a>
+        </div>
+      </div>
+    </footer>
+  </div>
+
+  <!-- Botón Flotante de WhatsApp -->
+  <a
+    href="https://wa.me/543751340173?text=Hola%20Facu%2C%20vi%20tu%20sitio%20web%20y%20quiero%20hacerte%20una%20consulta."
+    class="whatsapp-fab"
+    target="_blank"
+    rel="noopener noreferrer"
+    aria-label="Contactar por WhatsApp al +54 3751 340173"
+  >
+    <svg class="whatsapp-icon" viewBox="0 0 24 24" width="20" height="20" fill="currentColor" aria-hidden="true">
+      <path d="M12.03 2C6.51 2 2.04 6.47 2.04 11.99c0 1.76.46 3.48 1.33 4.99L2 22l5.16-1.35a9.95 9.95 0 0 0 4.87 1.24h.01c5.52 0 9.99-4.47 9.99-9.99 0-2.67-1.04-5.18-2.93-7.07A9.93 9.93 0 0 0 12.03 2Zm5.82 14.12c-.24.68-1.41 1.3-1.97 1.38-.51.08-1.15.11-1.86-.12-.43-.14-.98-.32-1.69-.63-2.97-1.28-4.91-4.27-5.06-4.47-.15-.2-1.21-1.61-1.21-3.07 0-1.46.76-2.18 1.03-2.48.27-.3.6-.37.8-.37.2 0 .4 0 .57.01.18.01.43-.07.67.51.25.6.84 2.06.91 2.21.08.15.13.33.03.53-.1.2-.15.32-.3.5-.15.17-.31.39-.45.52-.15.15-.3.31-.13.61.17.3.77 1.27 1.65 2.05 1.13 1.01 2.09 1.32 2.39 1.47.3.15.47.13.65-.08.17-.2.75-.87.95-1.17.2-.3.4-.25.67-.15.28.1 1.75.83 2.05.98.3.15.5.22.57.35.08.12.08.72-.16 1.4Z"/>
+    </svg>
+    <span class="whatsapp-fab-label">WhatsApp</span>
+  </a>
+
+  <!-- Modal Nativo de Inspección de Proyecto -->
+  <dialog class="project-modal" id="projectModal" closedby="any" aria-labelledby="modalProjectTitle">
+    <div class="modal-dialog">
+      <div class="modal-image-wrap">
+        <img id="modalProjectImg" src="" alt="" width="1919" height="956" decoding="async">
+      </div>
+      <div class="modal-content custom-scroll">
+        <div class="modal-top">
+          <div>
+            <span class="pill-badge" id="modalProjectCategory">Categoría</span>
+            <h1 class="modal-project-title" id="modalProjectTitle">Título</h1>
+          </div>
+          <button type="button" class="modal-close" id="modalCloseBtn" aria-label="Cerrar vista previa" autofocus>✕</button>
+        </div>
+        <p class="service-text" id="modalProjectDesc"></p>
+        <div class="project-tags" id="modalProjectTags"></div>
+        <div class="modal-actions-row">
+          <div class="modal-nav-group">
+            <button type="button" class="btn btn-ghost btn-sm" id="modalPrevBtn" aria-label="Proyecto anterior">← Anterior</button>
+            <span class="modal-counter" id="modalCounter" aria-live="polite">01 / 16</span>
+            <button type="button" class="btn btn-ghost btn-sm" id="modalNextBtn" aria-label="Proyecto siguiente">Siguiente →</button>
+          </div>
+          <div class="modal-cta-group">
+            <a href="contacto.html" class="btn btn-ghost btn-sm" id="modalQuoteLink">Solicitar similar</a>
+            <a href="#" class="btn btn-primary btn-sm" id="modalLiveLink" target="_blank" rel="noopener noreferrer">Visitar sitio web ↗</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </dialog>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
