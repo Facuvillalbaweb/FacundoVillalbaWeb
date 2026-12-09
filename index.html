@@ -43,8 +43,12 @@
   <link rel="image_src" href="https://facuvillalbaweb.com.ar/images/og-share.jpg">
 
   <!-- Iconos & Manifest -->
-  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="favicon.ico" sizes="48x48">
+  <link rel="icon" href="favicon-48x48.png" type="image/png" sizes="48x48">
+  <link rel="icon" href="favicon-96x96.png" type="image/png" sizes="96x96">
   <link rel="icon" href="images/icon-192.png" type="image/png" sizes="192x192">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="shortcut icon" href="favicon.ico">
   <link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png">
   <link rel="manifest" href="manifest.webmanifest">
 
@@ -106,7 +110,15 @@
         "name": "Facu Villalba WEB — Desarrollo Frontend & Diseño Web",
         "url": "https://facuvillalbaweb.com.ar/",
         "image": "https://facuvillalbaweb.com.ar/images/og-share.jpg",
-        "logo": "https://facuvillalbaweb.com.ar/images/icon-512.png",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://facuvillalbaweb.com.ar/#logo",
+          "url": "https://facuvillalbaweb.com.ar/images/icon-512.png",
+          "contentUrl": "https://facuvillalbaweb.com.ar/images/icon-512.png",
+          "width": 512,
+          "height": 512,
+          "caption": "Facu Villalba WEB"
+        },
         "provider": { "@id": "https://facuvillalbaweb.com.ar/#person" },
         "email": "facuvillalbaweb@gmail.com",
         "telephone": "+543751340173",
