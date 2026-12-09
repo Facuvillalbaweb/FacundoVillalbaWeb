@@ -1,0 +1,122 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset
+  xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+  xmlns:image="http://www.google.com/schemas/sitemap-image/1.1"
+>
+  <url>
+    <loc>https://facuvillalbaweb.com.ar/</loc>
+    <lastmod>2026-12-07</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>1.0</priority>
+    <image:image>
+      <image:loc>https://facuvillalbaweb.com.ar/images/og-share.jpg</image:loc>
+      <image:title>Facu Villalba WEB — Desarrollo Frontend &amp; Diseño Web</image:title>
+      <image:caption>Portafolio profesional de Facu Villalba WEB</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://facuvillalbaweb.com.ar/images/facundo-villalba.webp</image:loc>
+      <image:title>Facundo Villalba — Desarrollador Frontend y Diseñador Web</image:title>
+    </image:image>
+  </url>
+
+  <url>
+    <loc>https://facuvillalbaweb.com.ar/proyectos.html</loc>
+    <lastmod>2026-12-07</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://facuvillalbaweb.com.ar/images/images-proyects/item-totalsalud.webp</image:loc>
+      <image:title>Total e Integral Salud</image:title>
+      <image:caption>Portal institucional de obra social con cobertura nacional y buscador de cartillas médicas PDF</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://facuvillalbaweb.com.ar/images/images-proyects/item-akconsulting.png</image:loc>
+      <image:title>AK Consulting</image:title>
+      <image:caption>Sitio corporativo de consultoría estratégica B2B</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://facuvillalbaweb.com.ar/images/images-proyects/item-estudioymr.png</image:loc>
+      <image:title>Estudio YMR</image:title>
+      <image:caption>Portal profesional para estudio jurídico</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://facuvillalbaweb.com.ar/images/images-proyects/item-contanet.png</image:loc>
+      <image:title>Contanet</image:title>
+      <image:caption>Plataforma de servicios contables y gestión empresarial</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://facuvillalbaweb.com.ar/images/images-proyects/item-abogados.png</image:loc>
+      <image:title>Estudio Jurídico Integral</image:title>
+      <image:caption>Landing institucional orientada a consultas legales</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://facuvillalbaweb.com.ar/images/images-proyects/item-companiausa.png</image:loc>
+      <image:title>Compañía USA</image:title>
+      <image:caption>Arquitectura web internacional para soluciones comerciales en Estados Unidos</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://facuvillalbaweb.com.ar/images/images-proyects/item-psicologa.jpg</image:loc>
+      <image:title>Consultorio Psicológico</image:title>
+      <image:caption>Experiencia web para atención clínica presencial y online</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://facuvillalbaweb.com.ar/images/images-proyects/item-psicopedagoga.png</image:loc>
+      <image:title>Espacio Psicopedagógico</image:title>
+      <image:caption>Plataforma informativa para acompañamiento educativo y familiar</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://facuvillalbaweb.com.ar/images/images-proyects/item.amatista.png</image:loc>
+      <image:title>Amatista Bienestar</image:title>
+      <image:caption>Diseño atmosférico para espacio de bienestar integral</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://facuvillalbaweb.com.ar/images/images-proyects/item-calamuchita.png</image:loc>
+      <image:title>Alojamiento Calamuchita</image:title>
+      <image:caption>Landing turística inmersiva enfocada en reservas directas</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://facuvillalbaweb.com.ar/images/images-proyects/item-turismoarg.png</image:loc>
+      <image:title>Turismo Argentina</image:title>
+      <image:caption>Catálogo visual de destinos y paquetes turísticos</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://facuvillalbaweb.com.ar/images/images-proyects/item.chascomus.png</image:loc>
+      <image:title>Destino Chascomús</image:title>
+      <image:caption>Guía visual y sitio promocional para Chascomús</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://facuvillalbaweb.com.ar/images/images-proyects/item-cocina.png</image:loc>
+      <image:title>Cocina &amp; Sabores</image:title>
+      <image:caption>Presencia web y carta digital gastronómica</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://facuvillalbaweb.com.ar/images/images-proyects/item-blackforce.png</image:loc>
+      <image:title>Blackforce Training</image:title>
+      <image:caption>Landing de alto impacto para centro de entrenamiento</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://facuvillalbaweb.com.ar/images/images-proyects/item-misticagym.png</image:loc>
+      <image:title>Mística Gym</image:title>
+      <image:caption>Presencia digital integral para centro de entrenamiento físico</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://facuvillalbaweb.com.ar/images/images-proyects/item-fitlife.png</image:loc>
+      <image:title>FitLife Studio</image:title>
+      <image:caption>Plataforma para programas de entrenamiento y nutrición</image:caption>
+    </image:image>
+  </url>
+
+  <url>
+    <loc>https://facuvillalbaweb.com.ar/servicios.html</loc>
+    <lastmod>2026-12-07</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+
+  <url>
+    <loc>https://facuvillalbaweb.com.ar/contacto.html</loc>
+    <lastmod>2026-12-07</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+</urlset>

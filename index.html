@@ -1,35 +1,55 @@
 <!DOCTYPE html>
-<html lang="es">
+<html lang="es-AR" prefix="og: https://ogp.me/ns#">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Facu Villalba WEB — Desarrollador Frontend &amp; Diseño Web</title>
-  <meta name="description" content="Portafolio personal de Facu Villalba WEB. Desarrollo frontend a medida, diseño UI/UX minimalista y arquitectura web de alto rendimiento para estudios, agencias y profesionales.">
+  <meta name="description" content="Portafolio profesional de Facu Villalba WEB. Desarrollo frontend a medida, diseño UI/UX minimalista y arquitectura web de alto rendimiento para estudios, agencias y profesionales.">
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+  <meta name="googlebot" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+  <meta name="author" content="Facundo Villalba">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <meta name="format-detection" content="telephone=no">
+  <meta name="geo.region" content="AR">
+  <meta name="geo.placename" content="Argentina">
   <meta name="theme-color" content="#060814">
   <meta name="color-scheme" content="dark">
+
+  <!-- Canonical & Hreflang -->
+  <link rel="canonical" href="https://facuvillalbaweb.com.ar/">
+  <link rel="alternate" hreflang="es-AR" href="https://facuvillalbaweb.com.ar/">
+  <link rel="alternate" hreflang="es" href="https://facuvillalbaweb.com.ar/">
+  <link rel="alternate" hreflang="x-default" href="https://facuvillalbaweb.com.ar/">
 
   <!-- Open Graph & Twitter -->
   <meta property="og:type" content="website">
   <meta property="og:locale" content="es_AR">
   <meta property="og:site_name" content="Facu Villalba WEB">
+  <meta property="og:url" content="https://facuvillalbaweb.com.ar/">
   <meta property="og:title" content="Facu Villalba WEB — Desarrollador Frontend &amp; Diseño Web">
   <meta property="og:description" content="Desarrollo frontend a medida, diseño UI/UX minimalista y arquitectura web de alto rendimiento para estudios, agencias y profesionales.">
-  <meta property="og:image" content="images/og-share.png">
-  <meta property="og:image:type" content="image/png">
+  <meta property="og:image" content="https://facuvillalbaweb.com.ar/images/og-share.jpg">
+  <meta property="og:image:url" content="https://facuvillalbaweb.com.ar/images/og-share.jpg">
+  <meta property="og:image:secure_url" content="https://facuvillalbaweb.com.ar/images/og-share.jpg">
+  <meta property="og:image:type" content="image/jpeg">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
   <meta property="og:image:alt" content="Facu Villalba WEB — Desarrollo Frontend y Diseño Web">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="Facu Villalba WEB — Desarrollador Frontend &amp; Diseño Web">
   <meta name="twitter:description" content="Desarrollo frontend a medida, diseño UI/UX minimalista y arquitectura web de alto rendimiento.">
-  <meta name="twitter:image" content="images/og-share.png">
+  <meta name="twitter:image" content="https://facuvillalbaweb.com.ar/images/og-share.jpg">
   <meta name="twitter:image:alt" content="Facu Villalba WEB — Desarrollo Frontend y Diseño Web">
-  <link rel="image_src" href="images/og-share.png">
+  <link rel="image_src" href="https://facuvillalbaweb.com.ar/images/og-share.jpg">
 
-  <!-- Favicon -->
+  <!-- Iconos & Manifest -->
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="images/icon-192.png" type="image/png" sizes="192x192">
+  <link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png">
+  <link rel="manifest" href="manifest.webmanifest">
 
-  <!-- Tipografías -->
+  <!-- Preload LCP & Tipografías -->
+  <link rel="preload" as="image" href="images/facundo-villalba.webp" type="image/webp" fetchpriority="high">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
@@ -38,19 +58,41 @@
   <link rel="stylesheet" href="normalize.css">
   <link rel="stylesheet" href="style.css">
 
-  <!-- Datos Estructurados -->
+  <!-- Datos Estructurados Schema.org -->
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
     "@graph": [
       {
+        "@type": "WebSite",
+        "@id": "https://facuvillalbaweb.com.ar/#website",
+        "url": "https://facuvillalbaweb.com.ar/",
+        "name": "Facu Villalba WEB",
+        "description": "Portafolio profesional de Facundo Villalba: desarrollo frontend a medida, diseño UI/UX minimalista y optimización web.",
+        "inLanguage": "es-AR",
+        "publisher": { "@id": "https://facuvillalbaweb.com.ar/#person" }
+      },
+      {
         "@type": "Person",
-        "@id": "#facu-villalba",
+        "@id": "https://facuvillalbaweb.com.ar/#person",
         "name": "Facundo Villalba",
         "alternateName": "Facu Villalba WEB",
+        "url": "https://facuvillalbaweb.com.ar/",
         "jobTitle": "Desarrollador Frontend & Diseñador Web",
         "description": "Desarrollador frontend y diseñador UI/UX especializado en sitios web a medida, arquitectura modular y rendimiento web.",
-        "image": "images/og-share.png",
+        "image": "https://facuvillalbaweb.com.ar/images/facundo-villalba.webp",
+        "sameAs": [
+          "https://github.com/facuvillalbaweb"
+        ],
+        "knowsAbout": [
+          "HTML5 Semántico",
+          "CSS Moderno",
+          "JavaScript",
+          "Diseño UI/UX",
+          "Core Web Vitals",
+          "SEO Técnico",
+          "Accesibilidad Web"
+        ],
         "email": "mailto:facuvillalbaweb@gmail.com",
         "telephone": "+543751340173",
         "address": {
@@ -60,16 +102,71 @@
       },
       {
         "@type": "ProfessionalService",
+        "@id": "https://facuvillalbaweb.com.ar/#business",
         "name": "Facu Villalba WEB — Desarrollo Frontend & Diseño Web",
-        "provider": { "@id": "#facu-villalba" },
-        "image": "images/og-share.png",
+        "url": "https://facuvillalbaweb.com.ar/",
+        "image": "https://facuvillalbaweb.com.ar/images/og-share.jpg",
+        "logo": "https://facuvillalbaweb.com.ar/images/icon-512.png",
+        "provider": { "@id": "https://facuvillalbaweb.com.ar/#person" },
+        "email": "facuvillalbaweb@gmail.com",
         "telephone": "+543751340173",
-        "areaServed": "Worldwide",
-        "serviceType": [
-          "Desarrollo Web & Landing Pages",
-          "Diseño UI/UX & Sistemas Adaptativos",
-          "Optimización de Rendimiento & SEO Técnico",
-          "Colaboración Frontend con Agencias"
+        "areaServed": ["AR", "Worldwide"],
+        "availableLanguage": ["es"],
+        "hasOfferCatalog": {
+          "@type": "OfferCatalog",
+          "name": "Servicios de Desarrollo Web & UI/UX",
+          "itemListElement": [
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Desarrollo Web & Landing Pages"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Diseño UI/UX & Sistemas Adaptativos"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Optimización de Rendimiento & SEO Técnico"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Rediseño & Colaboración con Agencias"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "@type": "ProfilePage",
+        "@id": "https://facuvillalbaweb.com.ar/#webpage",
+        "url": "https://facuvillalbaweb.com.ar/",
+        "name": "Facu Villalba WEB — Desarrollador Frontend & Diseño Web",
+        "isPartOf": { "@id": "https://facuvillalbaweb.com.ar/#website" },
+        "mainEntity": { "@id": "https://facuvillalbaweb.com.ar/#person" },
+        "inLanguage": "es-AR",
+        "breadcrumb": { "@id": "https://facuvillalbaweb.com.ar/#breadcrumb" }
+      },
+      {
+        "@type": "BreadcrumbList",
+        "@id": "https://facuvillalbaweb.com.ar/#breadcrumb",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Inicio",
+            "item": "https://facuvillalbaweb.com.ar/"
+          }
         ]
       }
     ]

@@ -1,0 +1,38 @@
+# Facu Villalba WEB
+
+> Desarrollador Frontend y Diseñador Web (UI/UX) en Argentina con disponibilidad remota global. Sitios web a medida, landing pages orientadas a conversión, diseño responsivo, accesibilidad y optimización técnica (Core Web Vitals y SEO).
+
+## Páginas Principales
+- [Inicio](https://facuvillalbaweb.com.ar/): Presentación profesional, propuesta de valor y stack técnico.
+- [Proyectos](https://facuvillalbaweb.com.ar/proyectos.html): Galería interactiva con 16 desarrollos web reales desplegados.
+- [Servicios](https://facuvillalbaweb.com.ar/servicios.html): Capacidades en desarrollo frontend, UI/UX, rendimiento y colaboración B2B con agencias.
+- [Contacto](https://facuvillalbaweb.com.ar/contacto.html): Formulario de consulta y canales directos de comunicación.
+
+## Servicios
+1. **Desarrollo Web & Landing Pages**: Construcción de sitios institucionales, portafolios y páginas de aterrizaje desde cero con HTML5 semántico, CSS modular y Vanilla JavaScript sin dependencias innecesarias.
+2. **Diseño UI/UX & Sistemas Adaptativos**: Interfaces minimalistas diseñadas para ordenadores, tablets y smartphones con micro-interacciones fluidas.
+3. **Optimización de Rendimiento & SEO Técnico**: Core Web Vitals, optimización de activos, animaciones a 60 FPS, SEO on-page y accesibilidad.
+4. **Rediseño & Colaboración con Agencias**: Maquetación pixel-perfect, mantenimiento y soporte frontend directo para estudios creativos.
+
+## Proyectos Destacados (16 Desarrollos)
+- [Total e Integral Salud](https://totaleintegralsalud.com.ar/): Obra social nacional con buscador de 14 cartillas médicas PDF por zona, FAQ y atención 24 hs.
+- [AK Consulting](https://akconsulting.com.ar/): Sitio corporativo de consultoría estratégica B2B.
+- [Estudio YMR](https://estudioymr.github.io/EstudioYMR/): Portal profesional jurídico con jerarquía editorial.
+- [Contanet](https://contanetestudio.github.io/EstudioContanet/): Plataforma de servicios contables y gestión empresarial.
+- [Estudio Jurídico Integral (Rodríguez & Asociados)](https://facuvillalbaweb.github.io/Rodriguez-Asociados/): Landing institucional legal.
+- [Compañía USA](https://tucompaniaenusa.github.io/TuCompaniaEnUSA/): Arquitectura web comercial internacional.
+- [Consultorio Psicológico](https://psicologafernanda.carrd.co/): Experiencia web para atención clínica presencial y online.
+- [Espacio Psicopedagógico](https://facuvillalbaweb.github.io/PsicopedagogaPaula/): Plataforma educativa y familiar.
+- [Amatista Bienestar](https://amatistahotel.com): Diseño web para espacio de bienestar integral.
+- [Alojamiento Calamuchita](https://facuvillalbaweb.github.io/Caba-aCalamuchita/): Vitrina turística enfocada en reservas directas.
+- [Turismo Argentina](https://facuvillalbaweb.github.io/turismoarg/): Catálogo visual de destinos y paquetes turísticos.
+- [Destino Chascomús](https://guarderianauticachascomus.com): Sitio promocional turístico y náutico.
+- [Cocina & Sabores](https://facuvillalbaweb.github.io/LandingEbookCocina/): Carta digital y presencia web gastronómica.
+- [Blackforce Training](https://facuvillalbaweb.github.io/GimnasioBlackforce/): Landing para centro de entrenamiento.
+- [Mística Gym](https://misticagym.com): Presencia digital integral para centro fitness.
+- [FitLife Studio](https://facuvillalbaweb.github.io/GimnasioFitlife/): Plataforma para programas de entrenamiento y nutrición.
+
+## Contacto Directo
+- Correo electrónico: facuvillalbaweb@gmail.com
+- WhatsApp: +54 3751 340173 (https://wa.me/543751340173)
+- Ubicación: Argentina · Trabajo Remoto Global (UTC-3)

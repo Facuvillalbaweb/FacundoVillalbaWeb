@@ -1,0 +1,17 @@
+User-agent: *
+Allow: /
+
+# Buscadores de IA y asistentes generativos (GEO)
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+Sitemap: https://facuvillalbaweb.com.ar/sitemap.xml
